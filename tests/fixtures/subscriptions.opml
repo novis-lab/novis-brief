@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0"><head><title>Export Inoreader de test</title></head><body>
+<outline text="Sciences"><outline type="rss" text="Journal de test" xmlUrl="https://journal.example/rss.xml"/></outline>
+<outline text="Technologie"><outline text="Développement"><outline type="rss" text="Outils de test" xmlUrl="https://outils.example/feed"/></outline></outline>
+</body></opml>

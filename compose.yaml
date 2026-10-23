@@ -1,0 +1,14 @@
+services:
+  brief:
+    build: .
+    ports:
+      - "127.0.0.1:8877:8877"
+    environment:
+      NOVIS_HOST: 0.0.0.0
+      NOVIS_TRUSTED_HOSTS: "localhost,127.0.0.1"
+      NOVIS_ACCESS_TOKEN: "${NOVIS_ACCESS_TOKEN:?Définir NOVIS_ACCESS_TOKEN avec 24 caractères minimum dans .env}"
+    volumes:
+      - brief-data:/app/data
+    restart: unless-stopped
+volumes:
+  brief-data:

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Journal de test</title><link>https://journal.example/</link><description>Flux de test, pas une source d’actualité réelle</description>
+<item><title>Un laboratoire publie un atlas spatial ouvert aux chercheurs</title><link>https://journal.example/atlas?utm_source=rss&amp;id=42</link><description><![CDATA[<p>Un laboratoire de démonstration publie un catalogue spatial accompagné de sa documentation.</p><script>alert('no')</script>]]></description><content:encoded><![CDATA[<p>Un laboratoire de démonstration publie un catalogue spatial.</p><p>La documentation permet de retrouver les instruments et les périodes de mesure.</p>]]></content:encoded><pubDate>Fri, 25 Sep 2026 08:00:00 +0200</pubDate></item>
+<item><title>Un nouveau guide de développement Python est publié</title><link>https://journal.example/python</link><description>Un guide fictif rassemble des exemples de tests et des explications sur les erreurs.</description></item>
+</channel></rss>

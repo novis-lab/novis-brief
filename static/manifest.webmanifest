@@ -1,0 +1,24 @@
+{
+  "id": "/",
+  "name": "Novis Brief",
+  "short_name": "Novis Brief",
+  "lang": "fr",
+  "description": "Votre actualité, trois fois par jour.",
+  "start_url": "/#brief",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f8f8f4",
+  "theme_color": "#173f35",
+  "categories": ["news", "productivity"],
+  "icons": [
+    {"src":"/static/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"/static/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ],
+  "shortcuts": [
+    {"name":"Mon brief","short_name":"Brief","url":"/#brief","icons":[{"src":"/static/icon-192.png","sizes":"192x192"}]},
+    {"name":"Sujets suivis","short_name":"Suivis","url":"/#topics","icons":[{"src":"/static/icon-192.png","sizes":"192x192"}]},
+    {"name":"Sources","short_name":"Sources","url":"/#sources","icons":[{"src":"/static/icon-192.png","sizes":"192x192"}]}
+  ]
+}
